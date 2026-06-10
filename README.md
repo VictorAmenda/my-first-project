@@ -8,7 +8,7 @@ This is my first repository to practice with Claude Code and learn how to create
 
 ## Getting Started
 
-To get started with this project, clone the repository and follow the instructions bellow.
+To get started with this project, clone the repository and follow the instructions below.
 
 ```bash
 git clone <repository-url>
